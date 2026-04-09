@@ -1,0 +1,19 @@
+# Local env files with secrets
+.env
+.env.*
+!.env.example
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Runtime and local database artifacts
+logs/
+*.log
+data.db
